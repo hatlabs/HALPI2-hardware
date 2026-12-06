@@ -1,0 +1,50 @@
+[board]
+kicad_pcb = "HALPI2.kicad_pcb"
+
+[files]
+gerbers = "assembly-panel/gerbers.zip"
+bom = "assembly-panel/bom.csv"
+cpl = "assembly-panel/pos.csv"
+
+[pcb]
+layers = 6
+base_material = "FR-4"
+thickness = 1.6
+quantity = 75
+product_type = "Industrial/Consumer electronics"
+different_design = 1
+delivery_format = "Panel by Customer"
+panel_columns = 1
+panel_rows = 2
+x_out = "Accept"
+color = "Blue"
+silkscreen = "White"
+surface_finish = "ENIG"
+gold_thickness = '1 U"'
+outer_copper_weight = 1
+inner_copper_weight = 0.5
+via_covering = "Epoxy Filled & Capped"
+mark_on_pcb = "Remove Mark"
+castellated_holes = false
+specify_stackup = true
+layer_stackup = "JLC06161H-3313"
+impedance_control = "±10% (±5Ω if value≤50Ω)"
+material_type = "FR4 TG135"
+gold_fingers = false
+min_via_hole = "0.3mm/(0.4/0.45mm)"
+board_outline_tolerance = "±0.2mm(Regular)"
+press_fit_holes = "No"
+edge_plating = false
+ul_marking = "No"
+silkscreen_technology = "Ink-jet Printing Silkscreen"
+
+[pcba]
+type = "Standard"
+side = "Both Sides"
+quantity = 75
+fiducials = "Added by Customer"
+confirm_parts_placement = false
+solder_paste = "High temp."
+conformal_coating = "No"
+special_stencil = "No"
+depanel = false
